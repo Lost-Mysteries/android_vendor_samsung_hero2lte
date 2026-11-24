@@ -1,0 +1,6 @@
+312a64d09c624445499e0eb8f8546b00fc780347cdc680fd6f5a267f8ade2ff0  ./vendor/firmware/brcm/BCM.samsung,hero2lte.hcd
+312a64d09c624445499e0eb8f8546b00fc780347cdc680fd6f5a267f8ade2ff0  ./vendor/firmware/brcm/BCM4359C0.samsung,hero2lte.hcd
+87b4d49efdb1670561e007df29a92e09881e56547500c3ec8e30e41628ebfe13  ./vendor/firmware/brcm/brcmfmac4359-pcie.bin
+f734f58e3e815f0e9d836d76a448c352d123d0bae007c7532f8088ee4c6e61fc  ./vendor/firmware/brcm/brcmfmac4359-pcie.samsung,hero2lte.txt
+87b4d49efdb1670561e007df29a92e09881e56547500c3ec8e30e41628ebfe13  ./vendor/firmware/brcm/brcmfmac4359c-pcie.bin
+f734f58e3e815f0e9d836d76a448c352d123d0bae007c7532f8088ee4c6e61fc  ./vendor/firmware/brcm/brcmfmac4359c-pcie.samsung,hero2lte.txt
